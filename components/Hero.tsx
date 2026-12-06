@@ -37,7 +37,7 @@ export function Hero() {
         </motion.p>
         <motion.div initial={reduce ? false : { opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: D + 0.8, duration: 0.9 }} className="flex flex-col items-center">
           <p className="mt-6 max-w-xl text-base leading-relaxed text-ivory/80 sm:text-lg">
-            An online Model United Nations conference, organised by six friends, where students practise diplomacy, research and negotiation together.
+            An online Model United Nations conference, organised by six members, where students practise diplomacy, research and negotiation together.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <a href="#about" className="rounded-full bg-gold px-7 py-3.5 font-medium text-ink transition hover:-translate-y-0.5 hover:bg-ivory">Explore NEXORA</a>

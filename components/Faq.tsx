@@ -5,7 +5,7 @@ import { Heading, Section } from "./Section";
 import { Reveal } from "./Reveal";
 
 const Q = [
-  ["What is NEXORA?", "NEXORA is the name of our online Model United Nations conference. It is independently organised by six friends and aims to bring students together through diplomacy, discussion, research, negotiation and collaborative problem-solving."],
+  ["What is NEXORA?", "NEXORA is the name of our online Model United Nations conference. It is independently organised by six members and aims to bring students together through diplomacy, discussion, research, negotiation and collaborative problem-solving."],
   ["Is NEXORA an online MUN?", "Yes. NEXORA is an online Model United Nations conference. Dates, committees and other details have not been finalised yet and will be announced on our official channels."],
   ["Can beginners apply to the organising team?", "Yes. Beginners and experienced MUN enthusiasts are both welcome to apply."],
   ["Can students from any college in India apply?", "Yes. We are recruiting students from colleges across India."],

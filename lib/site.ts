@@ -2,7 +2,7 @@ export const SITE = {
   name: "NEXORA",
   tagline: "Dialogue with Purpose. Leadership with Impact.",
   description:
-    "NEXORA is an online Model United Nations conference organised by six friends. We are recruiting organising-team members from colleges across India.",
+    "NEXORA is an online Model United Nations conference organised by six members. We are recruiting organising-team members from colleges across India.",
   formUrl: "https://docs.google.com/forms/d/1lG9YWxhqZOjj5XALcoXBivvX4auYGPI-pMPmZyGUjTg/viewform",
   email: "mun.nexora.official.team@gmail.com",
   phone: "+91 93166 67179",

@@ -17,7 +17,7 @@ export function Footer() {
           <li><a className="inline-flex items-center gap-2 hover:text-gold" href={SITE.instagram} target="_blank" rel="noopener noreferrer"><Instagram size={16} aria-hidden />Instagram</a></li>
         </ul>
       </div>
-      <p className="mx-auto mt-12 max-w-6xl text-sm text-ivory/50">© {new Date().getFullYear()} NEXORA. An online MUN conference independently organised by six friends.</p>
+      <p className="mx-auto mt-12 max-w-6xl text-sm text-ivory/50">© {new Date().getFullYear()} NEXORA. An online MUN conference independently organised by six members.</p>
     </footer>
   );
 }

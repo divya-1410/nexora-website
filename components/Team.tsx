@@ -21,7 +21,7 @@ const initials = (n: string) => n.split(" ").map((w) => w[0]).join("").slice(0, 
 export function Team() {
   return (
     <Section id="team">
-      <Reveal><Heading sub="Six friends are organising NEXORA. Three department head roles are still open.">The people behind NEXORA</Heading></Reveal>
+      <Reveal><Heading sub="Six members are organising NEXORA. Three department head roles are still open.">The people behind NEXORA</Heading></Reveal>
 
       <Reveal delay={0.05} className="mt-14 grid gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 md:grid-cols-3">
         {HEADS.map(([role, name]) => (
